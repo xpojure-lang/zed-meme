@@ -1,11 +1,11 @@
-id = "beme"
-name = "Beme"
-description = "Beme language support for Zed — M-expression syntax over Clojure."
+id = "meme"
+name = "Meme"
+description = "Meme language support for Zed — M-expression syntax over Clojure."
 version = "0.4.0"
 schema_version = 1
 authors = ["xpojure-lang"]
-repository = "https://github.com/xpojure-lang/zed-beme"
+repository = "https://github.com/xpojure-lang/zed-meme"
 
-[grammars.beme]
-repository = "https://github.com/xpojure-lang/tree-sitter-beme"
-commit = "2f779b5c7f34772125040ce68ab2f11ad518455d"
+[grammars.meme]
+repository = "https://github.com/xpojure-lang/tree-sitter-meme"
+commit = "4cd5459b6938f3d783348f4cb9b6d253ee808962"

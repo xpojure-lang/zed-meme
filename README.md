@@ -1,5 +1,9 @@
-# zed-beme
+# zed-meme
 
-> **Archived.** Superseded by [zed-meme](https://github.com/xpojure-lang/zed-meme).
+Zed editor extension for the [meme](https://github.com/xpojure-lang/meme-clj) language — M-expression syntax for Clojure.
 
-Zed editor extension for `.beme` files. For the active meme syntax, use zed-meme.
+Provides syntax highlighting, indentation, brackets, and code outline for `.meme` files.
+
+## License
+
+MIT

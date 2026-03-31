@@ -26,8 +26,6 @@
 "}" @punctuation.bracket
 "#{" @punctuation.bracket
 "#(" @punctuation.bracket
-"begin" @keyword
-"end" @keyword
 
 ; === Reader macro sigils ===
 
@@ -45,20 +43,11 @@
 ; === Call heads ===
 
 (call head: (symbol) @function)
-(begin_end_call head: (symbol) @function)
 (call head: (keyword) @function)
 
 ; === Definition names ===
 
 (call
-  head: (symbol) @function
-  .
-  (symbol) @type
-  (#any-of? @function "def" "defn" "defn-" "defmacro" "defonce"
-    "defprotocol" "defrecord" "deftype" "defmulti" "defmethod"
-    "definterface" "declare" "intern"))
-
-(begin_end_call
   head: (symbol) @function
   .
   (symbol) @type
